@@ -53,7 +53,3 @@ The macro is now available to documents opened in this Word installation. Your a
 ## Attribution
 
 The original VBA macro and this README were **generated with assistance from Microsoft Copilot** in December 2026, based on requirements supplied by the project author. Review, testing, and responsibility for use remain with the repository maintainer and users.
-
-## License
-
-No license has been selected. If you want peers to reuse and modify the code freely, consider adding an MIT `LICENSE` file before publishing.
